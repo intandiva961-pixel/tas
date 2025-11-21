@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Penjualan Produk Tas</title>
+    <style>
+        /* Reset dan gaya dasar */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f4f4f4;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header */
+        header {
+            background-color: #4caf50; /* Warna hijau untuk tema tas */
+            color: white;
+            padding: 20px 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 100;
+        }
+        header .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        header h1 {
+            font-size: 24px;
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+        }
+        nav ul li {
+            margin-left: 20px;
+        }
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            padding: 10px;
+            transition: background-color 0.3s;
+        }
+        nav ul li a:hover {
+            background-color: #388e3c;
+            border-radius: 5px;
+        }
+
+        /* Hero Section */
+        .hero {
+            background-image: url('https://via.placeholder.com/1200x600?text=Tas+Hero+Image'); /* Ganti dengan gambar tas asli */
+            background-size: cover;
+            background-position: center;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            margin-top: 80px; /* Offset untuk header fixed */
+        }
+        .hero h2 {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+        .hero p {
+            font-size: 24px;
+            margin-bottom: 30px;
+        }
+        .btn {
+            background-color: #79536a;
+            color: white;
+            padding: 15px 30px;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background-color 0.3s, transform 0.3s;
+            cursor: pointer;
+        }
+        .btn:hover {
+            background-color: #095c06;
+            transform: translateY(-5px); /* Efek pindah tempat saat hover */
+        }
+
+        /* Produk Section */
+        .products {
+            padding: 50px 0;
+            background-color: white;
+        }
+        .products h2 {
+            text-align: center;
+            margin-bottom: 40px;
+            color: #4caf50;
+        }
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+        .product {
+            background-color: #fff;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            overflow: hidden;
+            transition: transform 0.3s, box-shadow 0.3s;
+            cursor: pointer;
+        }
+        .product:hover {
+            transform: translateY(-10px); /* Efek pindah tempat saat hover */
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+        .product img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+        .product h3 {
+            padding: 15px;
+            font-size: 20px;
+        }
+        .product p {
+            padding: 0 15px;
+            color: #666;
+        }
+        .product .btn {
+            display: block;
+            margin: 15px;
+            text-align: center;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+        }
+
+        /* Responsivitas */
+        @media (max-width: 768px) {
+            header .container {
+                flex-direction: column;
+            }
+            nav ul {
+                margin-top: 10px;
+            }
+            nav ul li {
+                margin-left: 0;
+                margin-right: 10px;
+            }
+            .hero h2 {
+                font-size: 36px;
+            }
+            .hero p {
+                font-size: 18px;
+            }
+            .product-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Toko Tas Online</h1>
+            <nav>
+                <ul>
+                    <li><a href="#hero">Beranda</a></li>
+                    <li><a href="#products">Produk</a></li>
+                    <li><a href="#contact">Kontak</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="hero" class="hero">
+        <div class="container">
+            <h2>Selamat Datang di Toko Tas Kami</h2>
+            <p>Temukan tas berkualitas tinggi untuk setiap kebutuhan Anda.</p>
+            <a href="#products" class="btn">Lihat Produk</a>
+        </div>
+    </section>
+
+    <section id="products" class="products">
+        <div class="container">
+            <h2>Produk Unggulan Tas</h2>
+            <div class="product-grid">
+                <div class="product">
+                    <img src="10542092_1.webp" alt="Tas Ransel">
+                    <h3>Tas Ransel</h3>
+                    <p>Tas ransel nyaman untuk sekolah atau kerja, dengan desain modern.</p>
+                    <a href="#" class="btn">Beli Sekarang</a>
+                </div>
+                <div class="product">
+                    <img src="tas tangan.jpg" alt="Tas Tangan">
+                    <h3>Tas Tangan</h3>
+                    <p>Tas tangan elegan untuk acara formal atau sehari-hari.</p>
+                    <a href="#" class="btn">Beli Sekarang</a>
+                </div>
+                <div class="product">
+                    <img src="tas slempang.webp" alt="Tas Selempang">
+                    <h3>Tas Selempang</h3>
+                    <p>Tas selempang praktis dan stylish untuk traveling.</p>
+                    <a href="#" class="btn">Beli Sekarang</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; ifa arya novi ,no 14,kelas 11 tkj 1.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Script sederhana untuk smooth scroll pada link navigasi
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
